@@ -1,0 +1,9 @@
+# MAP INFO
+name: 
+version: 
+
+# ADVANCED NODES
+id,name,type,x,y,direction,properties
+
+# ADVANCED CURVES
+id,name,type,start_x,start_y,end_x,end_y,properties

@@ -1,0 +1,63 @@
+# MAP INFO
+name: 20251120190243732
+version: 1.0.6
+
+# ADVANCED NODES
+id,name,type,x,y,direction,properties
+1,AP12,ActionPoint,-3.5,-4.5,0,spin:bool:0.0
+2,AP11,ActionPoint,-5.85,-4.5,0,spin:bool:0.0
+3,AP13,ActionPoint,-3.5,-5.95,-1.5707963267948966,executor:string:0.0;recfile:string:0.0;spin:bool:0.0
+4,AP16,ActionPoint,-5.85,-6.2,1.5707963267948966,executor:string:0.0;recfile:string:0.0;spin:bool:0.0
+5,AP15,ActionPoint,-5.85,-8,-3.141592653589793,spin:bool:0.0
+6,AP14,ActionPoint,-3.5,-8,-3.141592653589793,spin:bool:0.0
+7,AP17,ActionPoint,-11,1,0,spin:bool:0.0
+8,AP18,ActionPoint,-9,1,0,spin:bool:0.0
+9,AP19,ActionPoint,-7.004,1,0,spin:bool:0.0
+10,AP20,ActionPoint,-5,1,0,spin:bool:0.0
+11,AP21,ActionPoint,-3,1,0,spin:bool:0.0
+12,AP22,ActionPoint,-3,0,-1.5707963267948966,spin:bool:0.0
+13,AP23,ActionPoint,-3,-1.23,-3.141592653589793,spin:bool:0.0
+14,AP24,ActionPoint,-5,-1.23,-3.141592653589793,spin:bool:0.0
+15,AP25,ActionPoint,-7.004,-1.23,-3.141592653589793,spin:bool:0.0
+16,AP26,ActionPoint,-9,-1.23,-3.141592653589793,spin:bool:0.0
+17,AP27,ActionPoint,-11,-1.23,-3.141592653589793,spin:bool:0.0
+18,AP28,ActionPoint,-11,0,1.5707963267948966,spin:bool:0.0
+
+# ADVANCED CURVES
+id,name,type,start_x,start_y,end_x,end_y,properties
+1,AP17-AP18,StraightPath,-11,1,-9,1,
+2,AP18-AP17,StraightPath,-9,1,-11,1,
+3,AP27-AP26,StraightPath,-11,-1.23,-9,-1.23,
+4,AP26-AP27,StraightPath,-9,-1.23,-11,-1.23,
+5,AP24-AP23,StraightPath,-5,-1.23,-3,-1.23,
+6,AP23-AP24,StraightPath,-3,-1.23,-5,-1.23,
+7,AP23-AP22,StraightPath,-3,-1.23,-3,0,
+8,AP22-AP23,StraightPath,-3,0,-3,-1.23,
+9,AP20-AP21,StraightPath,-5,1,-3,1,
+10,AP21-AP20,StraightPath,-3,1,-5,1,
+11,AP21-AP22,StraightPath,-3,1,-3,0,
+12,AP22-AP21,StraightPath,-3,0,-3,1,
+13,AP15-AP14,StraightPath,-5.85,-8,-3.5,-8,direction:int:0.0;movestyle:int:0.0
+14,AP14-AP15,StraightPath,-3.5,-8,-5.85,-8,direction:int:0.0;movestyle:int:0.0
+15,AP15-AP16,StraightPath,-5.85,-8,-5.85,-6.2,direction:int:0.0;movestyle:int:0.0
+16,AP16-AP15,StraightPath,-5.85,-6.2,-5.85,-8,direction:int:0.0;movestyle:int:0.0
+17,AP13-AP14,StraightPath,-3.5,-5.95,-3.5,-8,direction:int:0.0;movestyle:int:0.0
+18,AP14-AP13,StraightPath,-3.5,-8,-3.5,-5.95,direction:int:0.0;movestyle:int:0.0
+19,AP11-AP12,StraightPath,-5.85,-4.5,-3.5,-4.5,direction:int:0.0;movestyle:int:0.0
+20,AP12-AP11,StraightPath,-3.5,-4.5,-5.85,-4.5,direction:int:0.0;movestyle:int:0.0
+21,AP12-AP13,StraightPath,-3.5,-4.5,-3.5,-5.95,direction:int:0.0;movestyle:int:0.0
+22,AP13-AP12,StraightPath,-3.5,-5.95,-3.5,-4.5,direction:int:0.0;movestyle:int:0.0
+23,AP16-AP11,DegenerateBezier,-5.85,-6.2,-5.85,-4.5,direction:int:0.0;movestyle:int:0.0
+24,AP11-AP16,DegenerateBezier,-5.85,-4.5,-5.85,-6.2,direction:int:0.0;movestyle:int:0.0
+25,AP24-AP25,DegenerateBezier,-5,-1.23,-7.004,-1.23,direction:int:0.0
+26,AP25-AP24,DegenerateBezier,-7.004,-1.23,-5,-1.23,direction:int:0.0
+27,AP25-AP26,DegenerateBezier,-7.004,-1.23,-9,-1.23,direction:int:0.0
+28,AP26-AP25,DegenerateBezier,-9,-1.23,-7.004,-1.23,direction:int:0.0
+29,AP18-AP19,DegenerateBezier,-9,1,-7.004,1,direction:int:0.0
+30,AP19-AP18,DegenerateBezier,-7.004,1,-9,1,direction:int:0.0
+31,AP19-AP20,DegenerateBezier,-7.004,1,-5,1,direction:int:0.0
+32,AP20-AP19,DegenerateBezier,-5,1,-7.004,1,direction:int:0.0
+33,AP28-AP17,DegenerateBezier,-11,0,-11,1,direction:int:0.0
+34,AP17-AP28,DegenerateBezier,-11,1,-11,0,direction:int:0.0
+35,AP28-AP27,DegenerateBezier,-11,0,-11,-1.23,direction:int:0.0
+36,AP27-AP28,DegenerateBezier,-11,-1.23,-11,0,direction:int:0.0

@@ -1,0 +1,7081 @@
+===== AGV数据日志开始 - 2025-12-26 18:47:52 =====
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:48:20 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "CANCELED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5867,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "default_map",
+      "current_load_weight": 0,
+      "total_running_time": 42.42,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:48:19.944600"
+    }
+  ],
+  "timestamp": "2025-12-26T18:48:20.010718"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:48:21 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "CANCELED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5867,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "default_map",
+      "current_load_weight": 0,
+      "total_running_time": 42.42,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:48:21.308937"
+    }
+  ],
+  "timestamp": "2025-12-26T18:48:21.584549"
+}
+
+===== 地图数据发送记录 - 2025-12-26 18:48:35 =====
+文件名: 20251120190243732.txt
+# MAP INFO
+name: 20251120190243732
+version: 1.0.6
+
+# ADVANCED NODES
+id,name,type,x,y,direction,properties
+1,AP12,ActionPoint,-3.5,-4.5,0,spin:bool:0.0
+2,AP11,ActionPoint,-5.85,-4.5,0,spin:bool:0.0
+3,AP13,ActionPoint,-3.5,-5.95,-1.5707963267948966,executor:string:0.0;recfile:string:0.0;spin:bool:0.0
+4,AP16,ActionPoint,-5.85,-6.2,1.5707963267948966,executor:string:0.0;recfile:string:0.0;spin:bool:0.0
+5,AP15,ActionPoint,-5.85,-8,-3.141592653589793,spin:bool:0.0
+6,AP14,ActionPoint,-3.5,-8,-3.141592653589793,spin:bool:0.0
+7,AP17,ActionPoint,-11,1,0,spin:bool:0.0
+8,AP18,ActionPoint,-9,1,0,spin:bool:0.0
+9,AP19,ActionPoint,-7.004,1,0,spin:bool:0.0
+10,AP20,ActionPoint,-5,1,0,spin:bool:0.0
+11,AP21,ActionPoint,-3,1,0,spin:bool:0.0
+12,AP22,ActionPoint,-3,0,-1.5707963267948966,spin:bool:0.0
+13,AP23,ActionPoint,-3,-1.23,-3.141592653589793,spin:bool:0.0
+14,AP24,ActionPoint,-5,-1.23,-3.141592653589793,spin:bool:0.0
+15,AP25,ActionPoint,-7.004,-1.23,-3.141592653589793,spin:bool:0.0
+16,AP26,ActionPoint,-9,-1.23,-3.141592653589793,spin:bool:0.0
+17,AP27,ActionPoint,-11,-1.23,-3.141592653589793,spin:bool:0.0
+18,AP28,ActionPoint,-11,0,1.5707963267948966,spin:bool:0.0
+
+# ADVANCED CURVES
+id,name,type,start_x,start_y,end_x,end_y,properties
+1,AP17-AP18,StraightPath,-11,1,-9,1,
+2,AP18-AP17,StraightPath,-9,1,-11,1,
+3,AP27-AP26,StraightPath,-11,-1.23,-9,-1.23,
+4,AP26-AP27,StraightPath,-9,-1.23,-11,-1.23,
+5,AP24-AP23,StraightPath,-5,-1.23,-3,-1.23,
+6,AP23-AP24,StraightPath,-3,-1.23,-5,-1.23,
+7,AP23-AP22,StraightPath,-3,-1.23,-3,0,
+8,AP22-AP23,StraightPath,-3,0,-3,-1.23,
+9,AP20-AP21,StraightPath,-5,1,-3,1,
+10,AP21-AP20,StraightPath,-3,1,-5,1,
+11,AP21-AP22,StraightPath,-3,1,-3,0,
+12,AP22-AP21,StraightPath,-3,0,-3,1,
+13,AP15-AP14,StraightPath,-5.85,-8,-3.5,-8,direction:int:0.0;movestyle:int:0.0
+14,AP14-AP15,StraightPath,-3.5,-8,-5.85,-8,direction:int:0.0;movestyle:int:0.0
+15,AP15-AP16,StraightPath,-5.85,-8,-5.85,-6.2,direction:int:0.0;movestyle:int:0.0
+16,AP16-AP15,StraightPath,-5.85,-6.2,-5.85,-8,direction:int:0.0;movestyle:int:0.0
+17,AP13-AP14,StraightPath,-3.5,-5.95,-3.5,-8,direction:int:0.0;movestyle:int:0.0
+18,AP14-AP13,StraightPath,-3.5,-8,-3.5,-5.95,direction:int:0.0;movestyle:int:0.0
+19,AP11-AP12,StraightPath,-5.85,-4.5,-3.5,-4.5,direction:int:0.0;movestyle:int:0.0
+20,AP12-AP11,StraightPath,-3.5,-4.5,-5.85,-4.5,direction:int:0.0;movestyle:int:0.0
+21,AP12-AP13,StraightPath,-3.5,-4.5,-3.5,-5.95,direction:int:0.0;movestyle:int:0.0
+22,AP13-AP12,StraightPath,-3.5,-5.95,-3.5,-4.5,direction:int:0.0;movestyle:int:0.0
+23,AP16-AP11,DegenerateBezier,-5.85,-6.2,-5.85,-4.5,direction:int:0.0;movestyle:int:0.0
+24,AP11-AP16,DegenerateBezier,-5.85,-4.5,-5.85,-6.2,direction:int:0.0;movestyle:int:0.0
+25,AP24-AP25,DegenerateBezier,-5,-1.23,-7.004,-1.23,direction:int:0.0
+26,AP25-AP24,DegenerateBezier,-7.004,-1.23,-5,-1.23,direction:int:0.0
+27,AP25-AP26,DegenerateBezier,-7.004,-1.23,-9,-1.23,direction:int:0.0
+28,AP26-AP25,DegenerateBezier,-9,-1.23,-7.004,-1.23,direction:int:0.0
+29,AP18-AP19,DegenerateBezier,-9,1,-7.004,1,direction:int:0.0
+30,AP19-AP18,DegenerateBezier,-7.004,1,-9,1,direction:int:0.0
+31,AP19-AP20,DegenerateBezier,-7.004,1,-5,1,direction:int:0.0
+32,AP20-AP19,DegenerateBezier,-5,1,-7.004,1,direction:int:0.0
+33,AP28-AP17,DegenerateBezier,-11,0,-11,1,direction:int:0.0
+34,AP17-AP28,DegenerateBezier,-11,1,-11,0,direction:int:0.0
+35,AP28-AP27,DegenerateBezier,-11,0,-11,-1.23,direction:int:0.0
+36,AP27-AP28,DegenerateBezier,-11,-1.23,-11,0,direction:int:0.0
+===== 地图数据发送记录结束 =====
+
+===== 任务信息接收记录 - 2025-12-26 18:50:19 =====
+{
+  "priority": 2,
+  "type": "transport",
+  "target_location": "AP25",
+  "device_id": "AGV-002",
+  "device_name": "AGV搬运车-002",
+  "task_name": "运输任务1",
+  "max_speed": 5.5,
+  "create_time": "2025-12-26 18:50:20",
+  "task_id": "T071"
+}
+处理结果: {'success': True, 'task_id': 'T071', 'message': '任务已成功添加到调度系统', 'timestamp': '2025-12-26T18:50:19.265023'}
+===== 任务信息接收记录结束 =====
+
+===== 任务信息接收记录 - 2025-12-26 18:50:19 =====
+{
+  "priority": 2,
+  "type": "transport",
+  "target_location": "AP17",
+  "device_id": "AGV-002",
+  "device_name": "AGV搬运车-002",
+  "task_name": "运输任务2",
+  "max_speed": 3.0,
+  "create_time": "2025-12-26 18:50:20",
+  "task_id": "T072"
+}
+处理结果: {'success': True, 'task_id': 'T072', 'message': '任务已成功添加到调度系统', 'timestamp': '2025-12-26T18:50:19.278061'}
+===== 任务信息接收记录结束 =====
+
+===== 任务信息接收记录 - 2025-12-26 18:50:19 =====
+{
+  "priority": 2,
+  "type": "transport",
+  "target_location": "AP21",
+  "device_id": "AGV-002",
+  "device_name": "AGV搬运车-002",
+  "task_name": "运输任务3",
+  "max_speed": 0.5,
+  "create_time": "2025-12-26 18:50:20",
+  "task_id": "T073"
+}
+处理结果: {'success': True, 'task_id': 'T073', 'message': '任务已成功添加到调度系统', 'timestamp': '2025-12-26T18:50:19.289191'}
+===== 任务信息接收记录结束 =====
+
+===== 任务信息接收记录 - 2025-12-26 18:50:19 =====
+{
+  "priority": 2,
+  "type": "transport",
+  "target_location": "AP25",
+  "device_id": "AGV-002",
+  "device_name": "AGV搬运车-002",
+  "task_name": "运输任务4",
+  "max_speed": -2.0,
+  "create_time": "2025-12-26 18:50:20",
+  "task_id": "T074"
+}
+处理结果: {'success': True, 'task_id': 'T074', 'message': '任务已成功添加到调度系统', 'timestamp': '2025-12-26T18:50:19.300565'}
+===== 任务信息接收记录结束 =====
+
+===== 任务信息接收记录 - 2025-12-26 18:50:19 =====
+{
+  "priority": 2,
+  "type": "transport",
+  "target_location": "AP17",
+  "device_id": "AGV-002",
+  "device_name": "AGV搬运车-002",
+  "task_name": "运输任务5",
+  "max_speed": -4.5,
+  "create_time": "2025-12-26 18:50:20",
+  "task_id": "T075"
+}
+处理结果: {'success': True, 'task_id': 'T075', 'message': '任务已成功添加到调度系统', 'timestamp': '2025-12-26T18:50:19.308296'}
+===== 任务信息接收记录结束 =====
+
+===== 任务完成状态发送记录 - 2025-12-26 18:52:00 =====
+{
+  "task_id": "T072",
+  "status": "completed",
+  "completion_time": "2025-12-26T18:51:59.969875",
+  "agv_id": "AMB-01",
+  "agv_name": "",
+  "task_type": "",
+  "target_location": ""
+}
+===== 任务完成状态发送记录结束 =====
+
+===== 任务完成状态发送记录 - 2025-12-26 18:52:20 =====
+{
+  "task_id": "T073",
+  "status": "completed",
+  "completion_time": "2025-12-26T18:52:20.462964",
+  "agv_id": "AMB-01",
+  "agv_name": "",
+  "task_type": "",
+  "target_location": ""
+}
+===== 任务完成状态发送记录结束 =====
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:52:37 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.6013,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 63.664,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:52:37.046902"
+    }
+  ],
+  "timestamp": "2025-12-26T18:52:37.087323"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:52:39 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.6089,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 63.672,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:52:38.899153"
+    }
+  ],
+  "timestamp": "2025-12-26T18:52:39.009818"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:52:40 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.6298,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 63.712,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:52:40.947026"
+    }
+  ],
+  "timestamp": "2025-12-26T18:52:40.986368"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:52:43 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.6696,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 64.035,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:52:43.012308"
+    }
+  ],
+  "timestamp": "2025-12-26T18:52:43.134630"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:52:45 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.7099,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 64.675,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:52:44.944741"
+    }
+  ],
+  "timestamp": "2025-12-26T18:52:45.003596"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:52:46 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.7006,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 65.644,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:52:46.882455"
+    }
+  ],
+  "timestamp": "2025-12-26T18:52:46.945284"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:52:48 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "SUSPENDED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.7319,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 66.263,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:52:48.899332"
+    }
+  ],
+  "timestamp": "2025-12-26T18:52:48.982351"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:52:50 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "SUSPENDED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.7319,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 66.263,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:52:50.863350"
+    }
+  ],
+  "timestamp": "2025-12-26T18:52:50.923927"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:52:52 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.7427,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 66.295,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:52:52.849571"
+    }
+  ],
+  "timestamp": "2025-12-26T18:52:52.936223"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:52:55 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.7811,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 66.597,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:52:54.945820"
+    }
+  ],
+  "timestamp": "2025-12-26T18:52:55.002512"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:52:57 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.7725,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 67.396,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:52:56.896137"
+    }
+  ],
+  "timestamp": "2025-12-26T18:52:57.079627"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:52:58 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.766,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 67.521,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:52:58.869938"
+    }
+  ],
+  "timestamp": "2025-12-26T18:52:58.939545"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:53:00 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "COMPLETED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.7781,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 67.521,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:53:00.865523"
+    }
+  ],
+  "timestamp": "2025-12-26T18:53:00.912511"
+}
+
+===== 任务完成状态发送记录 - 2025-12-26 18:53:01 =====
+{
+  "task_id": "T074",
+  "status": "completed",
+  "completion_time": "2025-12-26T18:53:01.092004",
+  "agv_id": "AMB-01",
+  "agv_name": "",
+  "task_type": "",
+  "target_location": ""
+}
+===== 任务完成状态发送记录结束 =====
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:53:02 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.7593,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 67.534,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:53:02.898669"
+    }
+  ],
+  "timestamp": "2025-12-26T18:53:02.940875"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:53:04 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.8036,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 67.784,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:53:04.893414"
+    }
+  ],
+  "timestamp": "2025-12-26T18:53:04.946230"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:53:06 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.7218,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 68.777,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:53:06.893221"
+    }
+  ],
+  "timestamp": "2025-12-26T18:53:06.964825"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:53:08 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.7179,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 69.809,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:53:08.889653"
+    }
+  ],
+  "timestamp": "2025-12-26T18:53:08.976347"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:53:11 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.624,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 70.953,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:53:10.949482"
+    }
+  ],
+  "timestamp": "2025-12-26T18:53:11.057300"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:53:13 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.6488,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 71.448,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:53:13.047025"
+    }
+  ],
+  "timestamp": "2025-12-26T18:53:13.144353"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:53:15 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.6352,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 71.523,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:53:15.052492"
+    }
+  ],
+  "timestamp": "2025-12-26T18:53:15.120758"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:53:17 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.6317,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 71.534,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:53:16.951621"
+    }
+  ],
+  "timestamp": "2025-12-26T18:53:17.012098"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:53:19 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.3198,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 71.545,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:53:18.985895"
+    }
+  ],
+  "timestamp": "2025-12-26T18:53:19.104684"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:53:21 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.2858,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 71.873,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:53:21.434150"
+    }
+  ],
+  "timestamp": "2025-12-26T18:53:21.718842"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:53:22 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.2627,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 72.156,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:53:22.907893"
+    }
+  ],
+  "timestamp": "2025-12-26T18:53:22.996775"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:53:24 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.3189,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 73.389,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:53:24.884395"
+    }
+  ],
+  "timestamp": "2025-12-26T18:53:24.952731"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:53:27 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.3924,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 73.754,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:53:27.268522"
+    }
+  ],
+  "timestamp": "2025-12-26T18:53:27.448038"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:53:29 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.3031,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 73.805,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:53:28.943621"
+    }
+  ],
+  "timestamp": "2025-12-26T18:53:29.013335"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:53:30 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.508,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 74.186,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:53:30.896230"
+    }
+  ],
+  "timestamp": "2025-12-26T18:53:30.980542"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:53:33 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "COMPLETED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5299,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 74.224,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:53:32.948959"
+    }
+  ],
+  "timestamp": "2025-12-26T18:53:33.016223"
+}
+
+===== 任务完成状态发送记录 - 2025-12-26 18:53:33 =====
+{
+  "task_id": "T075",
+  "status": "completed",
+  "completion_time": "2025-12-26T18:53:32.980498",
+  "agv_id": "AMB-01",
+  "agv_name": "",
+  "task_type": "",
+  "target_location": ""
+}
+===== 任务完成状态发送记录结束 =====
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:53:34 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "COMPLETED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5299,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 74.224,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:53:34.901393"
+    }
+  ],
+  "timestamp": "2025-12-26T18:53:34.939259"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:53:37 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "COMPLETED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5299,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 74.224,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:53:36.950893"
+    }
+  ],
+  "timestamp": "2025-12-26T18:53:37.007466"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:53:38 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "COMPLETED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5299,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 74.224,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:53:38.896198"
+    }
+  ],
+  "timestamp": "2025-12-26T18:53:38.962220"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:53:40 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "COMPLETED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5299,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 74.224,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:53:40.935047"
+    }
+  ],
+  "timestamp": "2025-12-26T18:53:40.978395"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:53:46 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "COMPLETED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5299,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 74.224,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:53:46.829917"
+    }
+  ],
+  "timestamp": "2025-12-26T18:53:46.864183"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:53:48 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "COMPLETED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5299,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 74.224,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:53:48.864205"
+    }
+  ],
+  "timestamp": "2025-12-26T18:53:48.946362"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:53:51 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "COMPLETED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5299,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 74.224,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:53:50.954299"
+    }
+  ],
+  "timestamp": "2025-12-26T18:53:51.138816"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:53:53 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "COMPLETED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5299,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 74.224,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:53:53.229670"
+    }
+  ],
+  "timestamp": "2025-12-26T18:53:53.441979"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:53:55 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "COMPLETED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5299,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 74.224,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:53:54.950650"
+    }
+  ],
+  "timestamp": "2025-12-26T18:53:55.002271"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:53:56 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "COMPLETED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5299,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 74.224,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:53:56.900752"
+    }
+  ],
+  "timestamp": "2025-12-26T18:53:56.939030"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:53:58 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "COMPLETED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5299,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 74.224,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:53:58.934648"
+    }
+  ],
+  "timestamp": "2025-12-26T18:53:58.995136"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:54:01 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "COMPLETED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5299,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 74.224,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:54:00.909214"
+    }
+  ],
+  "timestamp": "2025-12-26T18:54:01.008899"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:54:02 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "COMPLETED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5299,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 74.224,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:54:02.871730"
+    }
+  ],
+  "timestamp": "2025-12-26T18:54:02.937606"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:54:04 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "COMPLETED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5299,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 74.224,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:54:04.885017"
+    }
+  ],
+  "timestamp": "2025-12-26T18:54:04.946398"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:54:07 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "COMPLETED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5299,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 74.224,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:54:06.986126"
+    }
+  ],
+  "timestamp": "2025-12-26T18:54:07.117158"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:54:08 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "COMPLETED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5299,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 74.224,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:54:08.897970"
+    }
+  ],
+  "timestamp": "2025-12-26T18:54:08.932150"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:54:11 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "COMPLETED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5299,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 74.224,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:54:10.951256"
+    }
+  ],
+  "timestamp": "2025-12-26T18:54:11.010358"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:54:12 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "COMPLETED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5299,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 74.224,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:54:12.867793"
+    }
+  ],
+  "timestamp": "2025-12-26T18:54:12.938698"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:54:14 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "COMPLETED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5299,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 74.224,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:54:14.902463"
+    }
+  ],
+  "timestamp": "2025-12-26T18:54:14.963614"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:54:17 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "COMPLETED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5299,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 74.224,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:54:17.097795"
+    }
+  ],
+  "timestamp": "2025-12-26T18:54:17.446147"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:54:18 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "COMPLETED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5299,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 74.224,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:54:18.854398"
+    }
+  ],
+  "timestamp": "2025-12-26T18:54:18.912243"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:54:20 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "COMPLETED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5299,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 74.224,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:54:20.885115"
+    }
+  ],
+  "timestamp": "2025-12-26T18:54:20.927147"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:54:22 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "COMPLETED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5299,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 74.224,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:54:22.935194"
+    }
+  ],
+  "timestamp": "2025-12-26T18:54:22.973202"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:54:25 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "COMPLETED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5299,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 74.224,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:54:24.948005"
+    }
+  ],
+  "timestamp": "2025-12-26T18:54:25.162713"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:54:26 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "COMPLETED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5299,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 74.224,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:54:26.937071"
+    }
+  ],
+  "timestamp": "2025-12-26T18:54:26.983796"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:54:29 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "COMPLETED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5299,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 74.224,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:54:28.914349"
+    }
+  ],
+  "timestamp": "2025-12-26T18:54:29.115024"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:54:30 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "COMPLETED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5299,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 74.224,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:54:30.843903"
+    }
+  ],
+  "timestamp": "2025-12-26T18:54:30.902540"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:54:33 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "COMPLETED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5299,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 74.224,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:54:32.942969"
+    }
+  ],
+  "timestamp": "2025-12-26T18:54:33.005857"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:54:35 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "COMPLETED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5299,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 74.224,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:54:34.995553"
+    }
+  ],
+  "timestamp": "2025-12-26T18:54:35.123626"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:54:36 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "COMPLETED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5299,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 74.224,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:54:36.934519"
+    }
+  ],
+  "timestamp": "2025-12-26T18:54:36.976529"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:54:38 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "COMPLETED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5299,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 74.224,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:54:38.889444"
+    }
+  ],
+  "timestamp": "2025-12-26T18:54:38.946287"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:54:40 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "COMPLETED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5299,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 74.224,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:54:40.900521"
+    }
+  ],
+  "timestamp": "2025-12-26T18:54:40.969107"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:54:43 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "COMPLETED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5299,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 74.224,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:54:42.907971"
+    }
+  ],
+  "timestamp": "2025-12-26T18:54:43.059537"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:54:45 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "COMPLETED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5299,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 74.224,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:54:44.950535"
+    }
+  ],
+  "timestamp": "2025-12-26T18:54:45.014201"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:54:47 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "COMPLETED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5299,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 74.224,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:54:46.941351"
+    }
+  ],
+  "timestamp": "2025-12-26T18:54:47.087577"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:54:49 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "COMPLETED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5299,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 74.224,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:54:49.354008"
+    }
+  ],
+  "timestamp": "2025-12-26T18:54:49.760204"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:54:51 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "COMPLETED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5299,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 74.224,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:54:51.144199"
+    }
+  ],
+  "timestamp": "2025-12-26T18:54:51.386679"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:55:12 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "COMPLETED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5299,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 74.224,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:55:12.725681"
+    }
+  ],
+  "timestamp": "2025-12-26T18:55:12.775981"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:55:23 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "COMPLETED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5299,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 74.224,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:55:23.325209"
+    }
+  ],
+  "timestamp": "2025-12-26T18:55:23.593252"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:55:24 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "COMPLETED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5299,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 74.224,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:55:23.969907"
+    }
+  ],
+  "timestamp": "2025-12-26T18:55:24.755780"
+}
+
+===== 任务信息接收记录 - 2025-12-26 18:55:24 =====
+{
+  "priority": 2,
+  "type": "transport",
+  "target_location": "AP21",
+  "device_id": "AGV-002",
+  "device_name": "AGV搬运车-002",
+  "task_name": "运输任务1",
+  "max_speed": 5.5,
+  "create_time": "2025-12-26 18:55:23",
+  "task_id": "T076"
+}
+处理结果: {'success': True, 'task_id': 'T076', 'message': '任务已成功添加到调度系统', 'timestamp': '2025-12-26T18:55:24.767227'}
+===== 任务信息接收记录结束 =====
+
+===== 任务信息接收记录 - 2025-12-26 18:55:24 =====
+{
+  "priority": 2,
+  "type": "transport",
+  "target_location": "AP25",
+  "device_id": "AGV-002",
+  "device_name": "AGV搬运车-002",
+  "task_name": "运输任务2",
+  "max_speed": 3.0,
+  "create_time": "2025-12-26 18:55:23",
+  "task_id": "T077"
+}
+处理结果: {'success': True, 'task_id': 'T077', 'message': '任务已成功添加到调度系统', 'timestamp': '2025-12-26T18:55:24.773820'}
+===== 任务信息接收记录结束 =====
+
+===== 任务信息接收记录 - 2025-12-26 18:55:24 =====
+{
+  "priority": 2,
+  "type": "transport",
+  "target_location": "AP17",
+  "device_id": "AGV-002",
+  "device_name": "AGV搬运车-002",
+  "task_name": "运输任务3",
+  "max_speed": 0.5,
+  "create_time": "2025-12-26 18:55:23",
+  "task_id": "T078"
+}
+处理结果: {'success': True, 'task_id': 'T078', 'message': '任务已成功添加到调度系统', 'timestamp': '2025-12-26T18:55:24.780711'}
+===== 任务信息接收记录结束 =====
+
+===== 任务信息接收记录 - 2025-12-26 18:55:24 =====
+{
+  "priority": 2,
+  "type": "transport",
+  "target_location": "AP21",
+  "device_id": "AGV-002",
+  "device_name": "AGV搬运车-002",
+  "task_name": "运输任务4",
+  "max_speed": -2.0,
+  "create_time": "2025-12-26 18:55:23",
+  "task_id": "T079"
+}
+处理结果: {'success': True, 'task_id': 'T079', 'message': '任务已成功添加到调度系统', 'timestamp': '2025-12-26T18:55:24.788864'}
+===== 任务信息接收记录结束 =====
+
+===== 任务信息接收记录 - 2025-12-26 18:55:24 =====
+{
+  "priority": 2,
+  "type": "transport",
+  "target_location": "AP25",
+  "device_id": "AGV-002",
+  "device_name": "AGV搬运车-002",
+  "task_name": "运输任务5",
+  "max_speed": -4.5,
+  "create_time": "2025-12-26 18:55:23",
+  "task_id": "T080"
+}
+处理结果: {'success': True, 'task_id': 'T080', 'message': '任务已成功添加到调度系统', 'timestamp': '2025-12-26T18:55:24.796855'}
+===== 任务信息接收记录结束 =====
+
+===== 任务信息接收记录 - 2025-12-26 18:55:24 =====
+{
+  "priority": 2,
+  "type": "transport",
+  "target_location": "AP17",
+  "device_id": "AGV-002",
+  "device_name": "AGV搬运车-002",
+  "task_name": "运输任务5",
+  "max_speed": -4.5,
+  "create_time": "2025-12-26 18:55:23",
+  "task_id": "T081"
+}
+处理结果: {'success': True, 'task_id': 'T081', 'message': '任务已成功添加到调度系统', 'timestamp': '2025-12-26T18:55:24.808956'}
+===== 任务信息接收记录结束 =====
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:55:34 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.6238,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 78.26,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:55:34.775870"
+    }
+  ],
+  "timestamp": "2025-12-26T18:55:34.907410"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:55:36 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.6361,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 79.79,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:55:36.741448"
+    }
+  ],
+  "timestamp": "2025-12-26T18:55:36.840621"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:55:38 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.6624,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 81.172,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:55:38.733829"
+    }
+  ],
+  "timestamp": "2025-12-26T18:55:38.785835"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:55:40 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.7813,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 81.998,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:55:40.537958"
+    }
+  ],
+  "timestamp": "2025-12-26T18:55:40.711639"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:55:42 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "COMPLETED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.7658,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 82.224,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:55:42.848426"
+    }
+  ],
+  "timestamp": "2025-12-26T18:55:42.904037"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:55:44 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "COMPLETED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.7602,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 82.224,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:55:44.710666"
+    }
+  ],
+  "timestamp": "2025-12-26T18:55:44.766944"
+}
+
+===== 任务完成状态发送记录 - 2025-12-26 18:55:45 =====
+{
+  "task_id": "T076",
+  "status": "completed",
+  "completion_time": "2025-12-26T18:55:45.407910",
+  "agv_id": "AMB-01",
+  "agv_name": "",
+  "task_type": "",
+  "target_location": ""
+}
+===== 任务完成状态发送记录结束 =====
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:55:46 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "COMPLETED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.7602,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 82.224,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:55:46.653778"
+    }
+  ],
+  "timestamp": "2025-12-26T18:55:46.718356"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:55:48 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.8459,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 82.228,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:55:48.730734"
+    }
+  ],
+  "timestamp": "2025-12-26T18:55:48.791766"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:55:50 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.7201,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 82.24,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:55:50.786060"
+    }
+  ],
+  "timestamp": "2025-12-26T18:55:50.886669"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:55:52 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.7272,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 82.314,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:55:52.662009"
+    }
+  ],
+  "timestamp": "2025-12-26T18:55:52.699631"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:55:54 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.7678,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 82.69,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:55:54.661674"
+    }
+  ],
+  "timestamp": "2025-12-26T18:55:54.710355"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:55:56 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.7623,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 83.376,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:55:56.726175"
+    }
+  ],
+  "timestamp": "2025-12-26T18:55:56.765908"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:55:58 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.6878,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 84.201,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:55:58.773537"
+    }
+  ],
+  "timestamp": "2025-12-26T18:55:58.817004"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:56:00 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.6604,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 84.483,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:56:00.752283"
+    }
+  ],
+  "timestamp": "2025-12-26T18:56:00.846414"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:56:02 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5759,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 84.486,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:56:02.660659"
+    }
+  ],
+  "timestamp": "2025-12-26T18:56:02.730800"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:56:05 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5898,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 84.488,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:56:04.900209"
+    }
+  ],
+  "timestamp": "2025-12-26T18:56:05.100666"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:56:06 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.609,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 84.503,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:56:06.689144"
+    }
+  ],
+  "timestamp": "2025-12-26T18:56:06.746195"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:56:08 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.6771,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 84.744,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:56:08.662132"
+    }
+  ],
+  "timestamp": "2025-12-26T18:56:08.706103"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:56:10 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.7206,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 85.731,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:56:10.770166"
+    }
+  ],
+  "timestamp": "2025-12-26T18:56:10.879048"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:56:13 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.7313,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 86.785,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:56:13.122951"
+    }
+  ],
+  "timestamp": "2025-12-26T18:56:13.198155"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:56:14 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.6974,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 87.924,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:56:14.752943"
+    }
+  ],
+  "timestamp": "2025-12-26T18:56:14.822304"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:56:16 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.7805,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 88.423,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:56:16.828436"
+    }
+  ],
+  "timestamp": "2025-12-26T18:56:16.922080"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:56:18 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "COMPLETED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.7708,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 88.505,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:56:18.744828"
+    }
+  ],
+  "timestamp": "2025-12-26T18:56:18.863530"
+}
+
+===== 任务完成状态发送记录 - 2025-12-26 18:56:20 =====
+{
+  "task_id": "T077",
+  "status": "completed",
+  "completion_time": "2025-12-26T18:56:20.053337",
+  "agv_id": "AMB-01",
+  "agv_name": "",
+  "task_type": "",
+  "target_location": ""
+}
+===== 任务完成状态发送记录结束 =====
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:56:20 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "COMPLETED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.7708,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 88.505,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:56:20.541015"
+    }
+  ],
+  "timestamp": "2025-12-26T18:56:20.592999"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:56:22 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.797,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 88.665,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:56:22.619482"
+    }
+  ],
+  "timestamp": "2025-12-26T18:56:22.684498"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:56:24 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.7825,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 89.137,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:56:24.586581"
+    }
+  ],
+  "timestamp": "2025-12-26T18:56:24.628762"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:56:26 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.7654,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 89.996,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:56:26.724977"
+    }
+  ],
+  "timestamp": "2025-12-26T18:56:26.789238"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:56:28 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.672,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 91.159,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:56:28.578287"
+    }
+  ],
+  "timestamp": "2025-12-26T18:56:28.647948"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:56:30 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.6589,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 92.36,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:56:30.672759"
+    }
+  ],
+  "timestamp": "2025-12-26T18:56:30.726371"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:56:32 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.6319,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 92.5,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:56:32.617097"
+    }
+  ],
+  "timestamp": "2025-12-26T18:56:32.730577"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:56:34 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.6121,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 92.506,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:56:34.583782"
+    }
+  ],
+  "timestamp": "2025-12-26T18:56:34.699777"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:56:36 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.3664,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 92.52,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:56:36.578315"
+    }
+  ],
+  "timestamp": "2025-12-26T18:56:36.627179"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:56:38 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.3282,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 92.596,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:56:38.789333"
+    }
+  ],
+  "timestamp": "2025-12-26T18:56:38.878280"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:56:41 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.2549,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 92.996,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:56:41.089546"
+    }
+  ],
+  "timestamp": "2025-12-26T18:56:41.146149"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:56:42 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.2924,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 93.745,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:56:42.729022"
+    }
+  ],
+  "timestamp": "2025-12-26T18:56:42.818739"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:56:44 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.3902,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 94.517,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:56:44.655258"
+    }
+  ],
+  "timestamp": "2025-12-26T18:56:44.690823"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:56:46 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.3787,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 94.745,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:56:46.535917"
+    }
+  ],
+  "timestamp": "2025-12-26T18:56:46.599626"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:56:49 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5217,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 94.839,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:56:49.151718"
+    }
+  ],
+  "timestamp": "2025-12-26T18:56:49.297367"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:56:50 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5345,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 94.871,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:56:50.552718"
+    }
+  ],
+  "timestamp": "2025-12-26T18:56:50.700702"
+}
+
+===== 任务完成状态发送记录 - 2025-12-26 18:56:52 =====
+{
+  "task_id": "T078",
+  "status": "completed",
+  "completion_time": "2025-12-26T18:56:51.939182",
+  "agv_id": "AMB-01",
+  "agv_name": "",
+  "task_type": "",
+  "target_location": ""
+}
+===== 任务完成状态发送记录结束 =====
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:56:52 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "COMPLETED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.549,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 94.871,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:56:52.555145"
+    }
+  ],
+  "timestamp": "2025-12-26T18:56:52.626536"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:56:55 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5765,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 95.1,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:56:54.701508"
+    }
+  ],
+  "timestamp": "2025-12-26T18:56:55.270813"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:56:56 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.614,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 95.651,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:56:56.584995"
+    }
+  ],
+  "timestamp": "2025-12-26T18:56:56.648456"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:56:58 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.6393,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 96.546,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:56:58.632924"
+    }
+  ],
+  "timestamp": "2025-12-26T18:56:58.679317"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:57:00 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.583,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 97.752,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:57:00.469367"
+    }
+  ],
+  "timestamp": "2025-12-26T18:57:00.567637"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:57:02 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.6491,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 99.292,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:57:02.587779"
+    }
+  ],
+  "timestamp": "2025-12-26T18:57:02.658051"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:57:04 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.6128,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 100.798,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:57:04.505554"
+    }
+  ],
+  "timestamp": "2025-12-26T18:57:04.621855"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:57:06 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.7004,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 102.521,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:57:06.624892"
+    }
+  ],
+  "timestamp": "2025-12-26T18:57:06.707308"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:57:08 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.769,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 102.875,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:57:08.579928"
+    }
+  ],
+  "timestamp": "2025-12-26T18:57:08.646083"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:57:10 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.766,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 102.904,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:57:10.666474"
+    }
+  ],
+  "timestamp": "2025-12-26T18:57:10.730543"
+}
+
+===== 任务完成状态发送记录 - 2025-12-26 18:57:10 =====
+{
+  "task_id": "T079",
+  "status": "completed",
+  "completion_time": "2025-12-26T18:57:10.884686",
+  "agv_id": "AMB-01",
+  "agv_name": "",
+  "task_type": "",
+  "target_location": ""
+}
+===== 任务完成状态发送记录结束 =====
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:57:12 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.7824,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 102.906,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:57:12.503790"
+    }
+  ],
+  "timestamp": "2025-12-26T18:57:12.615134"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:57:14 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.8,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 102.915,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:57:14.544617"
+    }
+  ],
+  "timestamp": "2025-12-26T18:57:14.874526"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:57:16 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.7172,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 102.92,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:57:16.535733"
+    }
+  ],
+  "timestamp": "2025-12-26T18:57:16.621334"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:57:18 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.7442,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 103.131,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:57:18.548170"
+    }
+  ],
+  "timestamp": "2025-12-26T18:57:18.644656"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:57:21 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.216,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 104.048,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:57:21.086455"
+    }
+  ],
+  "timestamp": "2025-12-26T18:57:21.135196"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:57:23 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.7108,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 104.861,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:57:23.059991"
+    }
+  ],
+  "timestamp": "2025-12-26T18:57:23.135131"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:57:25 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.673,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 105.118,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:57:25.045433"
+    }
+  ],
+  "timestamp": "2025-12-26T18:57:25.102238"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:57:27 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.6223,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 105.135,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:57:26.856708"
+    }
+  ],
+  "timestamp": "2025-12-26T18:57:27.081705"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:57:29 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5429,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 105.138,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:57:28.922163"
+    }
+  ],
+  "timestamp": "2025-12-26T18:57:29.027499"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:57:31 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5967,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 105.15,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:57:31.082017"
+    }
+  ],
+  "timestamp": "2025-12-26T18:57:31.212967"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:57:33 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.6428,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 105.371,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:57:32.829942"
+    }
+  ],
+  "timestamp": "2025-12-26T18:57:33.003460"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:57:34 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.685,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 105.94,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:57:34.783208"
+    }
+  ],
+  "timestamp": "2025-12-26T18:57:34.918554"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:57:37 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.6594,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 106.83,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:57:36.792550"
+    }
+  ],
+  "timestamp": "2025-12-26T18:57:37.028499"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:57:39 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.7622,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 108.532,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:57:39.022762"
+    }
+  ],
+  "timestamp": "2025-12-26T18:57:39.088665"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:57:41 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.7806,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 109.062,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:57:41.142334"
+    }
+  ],
+  "timestamp": "2025-12-26T18:57:41.231644"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:57:42 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.775,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 109.146,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:57:42.884640"
+    }
+  ],
+  "timestamp": "2025-12-26T18:57:42.977802"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:57:44 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "COMPLETED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.7746,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 109.146,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:57:44.790646"
+    }
+  ],
+  "timestamp": "2025-12-26T18:57:44.962838"
+}
+
+===== 任务完成状态发送记录 - 2025-12-26 18:57:45 =====
+{
+  "task_id": "T080",
+  "status": "completed",
+  "completion_time": "2025-12-26T18:57:45.281154",
+  "agv_id": "AMB-01",
+  "agv_name": "",
+  "task_type": "",
+  "target_location": ""
+}
+===== 任务完成状态发送记录结束 =====
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:57:46 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.7746,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 109.146,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:57:46.461169"
+    }
+  ],
+  "timestamp": "2025-12-26T18:57:46.487802"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:57:48 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.7799,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 109.271,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:57:48.523829"
+    }
+  ],
+  "timestamp": "2025-12-26T18:57:48.580800"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:57:50 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.7728,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 109.729,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:57:50.475386"
+    }
+  ],
+  "timestamp": "2025-12-26T18:57:50.521314"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:57:52 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.7323,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 110.993,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:57:52.631287"
+    }
+  ],
+  "timestamp": "2025-12-26T18:57:52.730326"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:57:54 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.6618,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 112.209,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:57:54.689264"
+    }
+  ],
+  "timestamp": "2025-12-26T18:57:54.766944"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:57:56 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.6492,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 112.951,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:57:56.760437"
+    }
+  ],
+  "timestamp": "2025-12-26T18:57:56.869398"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:57:58 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.6494,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 113.137,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:57:58.590845"
+    }
+  ],
+  "timestamp": "2025-12-26T18:57:58.626708"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:58:00 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5631,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 113.145,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:58:00.551205"
+    }
+  ],
+  "timestamp": "2025-12-26T18:58:00.593539"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:58:02 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.3455,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 113.161,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:58:02.579361"
+    }
+  ],
+  "timestamp": "2025-12-26T18:58:02.628720"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:58:04 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.3395,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 113.235,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:58:04.738572"
+    }
+  ],
+  "timestamp": "2025-12-26T18:58:04.821183"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:58:06 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.2614,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 113.616,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:58:06.551787"
+    }
+  ],
+  "timestamp": "2025-12-26T18:58:06.597149"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:58:08 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.2847,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 114.376,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:58:08.515951"
+    }
+  ],
+  "timestamp": "2025-12-26T18:58:08.574287"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:58:10 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.3935,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 115.316,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:58:10.554198"
+    }
+  ],
+  "timestamp": "2025-12-26T18:58:10.583064"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:58:12 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.3825,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 115.387,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:58:12.500959"
+    }
+  ],
+  "timestamp": "2025-12-26T18:58:12.545181"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:58:14 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.4826,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 115.411,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:58:14.557157"
+    }
+  ],
+  "timestamp": "2025-12-26T18:58:14.661144"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:58:16 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5327,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 115.451,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:58:16.478189"
+    }
+  ],
+  "timestamp": "2025-12-26T18:58:16.530612"
+}
+
+===== 任务完成状态发送记录 - 2025-12-26 18:58:17 =====
+{
+  "task_id": "T081",
+  "status": "completed",
+  "completion_time": "2025-12-26T18:58:17.674878",
+  "agv_id": "AMB-01",
+  "agv_name": "",
+  "task_type": "",
+  "target_location": ""
+}
+===== 任务完成状态发送记录结束 =====
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:58:18 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "COMPLETED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5265,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 115.451,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:58:18.501986"
+    }
+  ],
+  "timestamp": "2025-12-26T18:58:18.600323"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:58:20 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "COMPLETED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5265,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 115.451,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:58:20.510660"
+    }
+  ],
+  "timestamp": "2025-12-26T18:58:20.611473"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:58:24 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "COMPLETED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5265,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 115.451,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:58:23.172572"
+    }
+  ],
+  "timestamp": "2025-12-26T18:58:24.843014"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:58:25 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "COMPLETED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5265,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 115.451,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:58:25.508223"
+    }
+  ],
+  "timestamp": "2025-12-26T18:58:25.978904"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:58:26 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "COMPLETED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5265,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 115.451,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:58:26.529839"
+    }
+  ],
+  "timestamp": "2025-12-26T18:58:26.672083"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:58:28 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "COMPLETED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5265,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 115.451,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:58:28.682606"
+    }
+  ],
+  "timestamp": "2025-12-26T18:58:28.712059"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:58:30 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "COMPLETED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5265,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 115.451,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:58:30.522221"
+    }
+  ],
+  "timestamp": "2025-12-26T18:58:30.612746"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:58:32 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "COMPLETED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5265,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 115.451,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:58:32.587970"
+    }
+  ],
+  "timestamp": "2025-12-26T18:58:32.680250"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:58:35 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "COMPLETED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5265,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 115.451,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:58:34.817087"
+    }
+  ],
+  "timestamp": "2025-12-26T18:58:35.131136"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:58:38 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "COMPLETED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5265,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 115.451,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:58:36.716865"
+    }
+  ],
+  "timestamp": "2025-12-26T18:58:38.350170"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:58:39 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "COMPLETED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5265,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 115.451,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:58:38.961157"
+    }
+  ],
+  "timestamp": "2025-12-26T18:58:39.330906"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:58:41 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "COMPLETED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5265,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 115.451,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:58:40.633082"
+    }
+  ],
+  "timestamp": "2025-12-26T18:58:41.962982"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:58:43 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "COMPLETED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5265,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 115.451,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:58:43.131479"
+    }
+  ],
+  "timestamp": "2025-12-26T18:58:43.686288"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:58:44 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "COMPLETED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5265,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 115.451,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:58:44.622591"
+    }
+  ],
+  "timestamp": "2025-12-26T18:58:44.713817"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:58:46 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "COMPLETED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5265,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 115.451,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:58:46.633282"
+    }
+  ],
+  "timestamp": "2025-12-26T18:58:46.923247"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:58:48 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "COMPLETED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5265,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 115.451,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:58:48.616715"
+    }
+  ],
+  "timestamp": "2025-12-26T18:58:48.695963"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:58:51 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "COMPLETED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5265,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 115.451,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:58:51.098155"
+    }
+  ],
+  "timestamp": "2025-12-26T18:58:51.252946"
+}
+
+===== 任务信息接收记录 - 2025-12-26 18:59:10 =====
+{
+  "priority": 2,
+  "type": "transport",
+  "target_location": "AP21",
+  "device_id": "AGV-002",
+  "device_name": "AGV搬运车-002",
+  "task_name": "运输任务1",
+  "max_speed": 5.5,
+  "create_time": "2025-12-26 18:59:12",
+  "task_id": "T082"
+}
+处理结果: {'success': True, 'task_id': 'T082', 'message': '任务已成功添加到调度系统', 'timestamp': '2025-12-26T18:59:10.720188'}
+===== 任务信息接收记录结束 =====
+
+===== 任务信息接收记录 - 2025-12-26 18:59:10 =====
+{
+  "priority": 2,
+  "type": "transport",
+  "target_location": "AP25",
+  "device_id": "AGV-002",
+  "device_name": "AGV搬运车-002",
+  "task_name": "运输任务2",
+  "max_speed": 3.0,
+  "create_time": "2025-12-26 18:59:12",
+  "task_id": "T083"
+}
+处理结果: {'success': True, 'task_id': 'T083', 'message': '任务已成功添加到调度系统', 'timestamp': '2025-12-26T18:59:10.735586'}
+===== 任务信息接收记录结束 =====
+
+===== 任务信息接收记录 - 2025-12-26 18:59:10 =====
+{
+  "priority": 2,
+  "type": "transport",
+  "target_location": "AP17",
+  "device_id": "AGV-002",
+  "device_name": "AGV搬运车-002",
+  "task_name": "运输任务3",
+  "max_speed": 0.5,
+  "create_time": "2025-12-26 18:59:12",
+  "task_id": "T084"
+}
+处理结果: {'success': True, 'task_id': 'T084', 'message': '任务已成功添加到调度系统', 'timestamp': '2025-12-26T18:59:10.752294'}
+===== 任务信息接收记录结束 =====
+
+===== 任务信息接收记录 - 2025-12-26 18:59:10 =====
+{
+  "priority": 2,
+  "type": "transport",
+  "target_location": "AP21",
+  "device_id": "AGV-002",
+  "device_name": "AGV搬运车-002",
+  "task_name": "运输任务4",
+  "max_speed": -2.0,
+  "create_time": "2025-12-26 18:59:12",
+  "task_id": "T085"
+}
+处理结果: {'success': True, 'task_id': 'T085', 'message': '任务已成功添加到调度系统', 'timestamp': '2025-12-26T18:59:10.784013'}
+===== 任务信息接收记录结束 =====
+
+===== 任务信息接收记录 - 2025-12-26 18:59:10 =====
+{
+  "priority": 2,
+  "type": "transport",
+  "target_location": "AP25",
+  "device_id": "AGV-002",
+  "device_name": "AGV搬运车-002",
+  "task_name": "运输任务5",
+  "max_speed": -4.5,
+  "create_time": "2025-12-26 18:59:12",
+  "task_id": "T086"
+}
+处理结果: {'success': True, 'task_id': 'T086', 'message': '任务已成功添加到调度系统', 'timestamp': '2025-12-26T18:59:10.793972'}
+===== 任务信息接收记录结束 =====
+
+===== 任务信息接收记录 - 2025-12-26 18:59:10 =====
+{
+  "priority": 2,
+  "type": "transport",
+  "target_location": "AP17",
+  "device_id": "AGV-002",
+  "device_name": "AGV搬运车-002",
+  "task_name": "运输任务5",
+  "max_speed": -4.5,
+  "create_time": "2025-12-26 18:59:12",
+  "task_id": "T087"
+}
+处理结果: {'success': True, 'task_id': 'T087', 'message': '任务已成功添加到调度系统', 'timestamp': '2025-12-26T18:59:10.880271'}
+===== 任务信息接收记录结束 =====
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:59:18 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5622,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 117.576,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:59:18.658772"
+    }
+  ],
+  "timestamp": "2025-12-26T18:59:18.699555"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:59:20 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.6039,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 118.966,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:59:20.592555"
+    }
+  ],
+  "timestamp": "2025-12-26T18:59:20.697532"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:59:22 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.6682,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 120.528,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:59:22.439966"
+    }
+  ],
+  "timestamp": "2025-12-26T18:59:22.477711"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:59:24 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.6696,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 122.618,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:59:24.584445"
+    }
+  ],
+  "timestamp": "2025-12-26T18:59:24.617890"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:59:26 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.7764,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 123.312,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:59:26.652846"
+    }
+  ],
+  "timestamp": "2025-12-26T18:59:26.700250"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:59:28 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.7683,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 123.466,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:59:28.460932"
+    }
+  ],
+  "timestamp": "2025-12-26T18:59:28.549507"
+}
+
+===== 任务完成状态发送记录 - 2025-12-26 18:59:29 =====
+{
+  "task_id": "T082",
+  "status": "completed",
+  "completion_time": "2025-12-26T18:59:29.838342",
+  "agv_id": "AMB-01",
+  "agv_name": "",
+  "task_type": "",
+  "target_location": ""
+}
+===== 任务完成状态发送记录结束 =====
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:59:30 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.7678,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 123.47,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:59:30.429438"
+    }
+  ],
+  "timestamp": "2025-12-26T18:59:30.517995"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:59:32 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.8296,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 123.478,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:59:32.456978"
+    }
+  ],
+  "timestamp": "2025-12-26T18:59:32.532599"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:59:34 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.7284,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 123.487,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:59:34.516817"
+    }
+  ],
+  "timestamp": "2025-12-26T18:59:34.638720"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:59:36 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.7431,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 123.54,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:59:36.542175"
+    }
+  ],
+  "timestamp": "2025-12-26T18:59:36.624373"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:59:39 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.7666,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 123.884,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:59:38.739368"
+    }
+  ],
+  "timestamp": "2025-12-26T18:59:39.598068"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:59:41 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.7175,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 124.994,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:59:40.661441"
+    }
+  ],
+  "timestamp": "2025-12-26T18:59:41.342428"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:59:42 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.669,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 125.603,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:59:42.634624"
+    }
+  ],
+  "timestamp": "2025-12-26T18:59:42.748073"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:59:44 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.646,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 125.714,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:59:44.453322"
+    }
+  ],
+  "timestamp": "2025-12-26T18:59:44.554922"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:59:46 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.6033,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 125.72,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:59:46.532778"
+    }
+  ],
+  "timestamp": "2025-12-26T18:59:46.659054"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:59:48 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.6053,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 125.727,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:59:48.431955"
+    }
+  ],
+  "timestamp": "2025-12-26T18:59:48.492315"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:59:50 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.6356,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 125.782,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:59:50.602561"
+    }
+  ],
+  "timestamp": "2025-12-26T18:59:50.626169"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:59:52 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.651,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 126.126,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:59:52.547421"
+    }
+  ],
+  "timestamp": "2025-12-26T18:59:52.616220"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:59:54 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.7095,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 126.801,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:59:54.502657"
+    }
+  ],
+  "timestamp": "2025-12-26T18:59:54.576568"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:59:56 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.6473,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 127.767,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:59:56.352817"
+    }
+  ],
+  "timestamp": "2025-12-26T18:59:56.512839"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 18:59:58 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.6637,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 128.994,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T18:59:58.481957"
+    }
+  ],
+  "timestamp": "2025-12-26T18:59:58.562680"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 19:00:00 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.7452,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 129.702,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T19:00:00.524793"
+    }
+  ],
+  "timestamp": "2025-12-26T19:00:00.581979"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 19:00:02 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "COMPLETED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.7322,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 129.733,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T19:00:02.465997"
+    }
+  ],
+  "timestamp": "2025-12-26T19:00:02.532597"
+}
+
+===== 任务完成状态发送记录 - 2025-12-26 19:00:03 =====
+{
+  "task_id": "T083",
+  "status": "completed",
+  "completion_time": "2025-12-26T19:00:03.430878",
+  "agv_id": "AMB-01",
+  "agv_name": "",
+  "task_type": "",
+  "target_location": ""
+}
+===== 任务完成状态发送记录结束 =====
+
+===== AGV详细运行状态发送记录 - 2025-12-26 19:00:04 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.7319,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 129.733,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T19:00:04.582997"
+    }
+  ],
+  "timestamp": "2025-12-26T19:00:04.684146"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 19:00:06 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.7361,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 129.824,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T19:00:06.371448"
+    }
+  ],
+  "timestamp": "2025-12-26T19:00:06.549375"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 19:00:08 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.739,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 130.22,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T19:00:08.538887"
+    }
+  ],
+  "timestamp": "2025-12-26T19:00:08.574708"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 19:00:10 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.7696,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 131.471,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T19:00:10.443928"
+    }
+  ],
+  "timestamp": "2025-12-26T19:00:10.528744"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 19:00:12 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.6444,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 132.627,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T19:00:12.537493"
+    }
+  ],
+  "timestamp": "2025-12-26T19:00:12.610662"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 19:00:14 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.6609,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 133.474,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T19:00:14.531606"
+    }
+  ],
+  "timestamp": "2025-12-26T19:00:14.612145"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 19:00:16 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.6445,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 133.722,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T19:00:16.615070"
+    }
+  ],
+  "timestamp": "2025-12-26T19:00:16.649136"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 19:00:18 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.6253,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 133.738,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T19:00:18.556320"
+    }
+  ],
+  "timestamp": "2025-12-26T19:00:18.596580"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 19:00:20 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.4221,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 133.752,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T19:00:20.534912"
+    }
+  ],
+  "timestamp": "2025-12-26T19:00:20.570519"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 19:00:23 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.3279,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 133.769,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T19:00:22.920472"
+    }
+  ],
+  "timestamp": "2025-12-26T19:00:23.105184"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 19:00:24 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.2847,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 134.033,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T19:00:24.431869"
+    }
+  ],
+  "timestamp": "2025-12-26T19:00:24.569723"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 19:00:26 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.2644,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 135.125,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T19:00:26.621041"
+    }
+  ],
+  "timestamp": "2025-12-26T19:00:26.694200"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 19:00:28 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.3884,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 135.806,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T19:00:28.509335"
+    }
+  ],
+  "timestamp": "2025-12-26T19:00:28.544313"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 19:00:30 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.3874,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 135.973,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T19:00:30.476521"
+    }
+  ],
+  "timestamp": "2025-12-26T19:00:30.538672"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 19:00:32 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.2641,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 135.989,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T19:00:32.473130"
+    }
+  ],
+  "timestamp": "2025-12-26T19:00:32.513889"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 19:00:34 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5155,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 136.049,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T19:00:34.548683"
+    }
+  ],
+  "timestamp": "2025-12-26T19:00:34.637398"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 19:00:36 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "COMPLETED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5501,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 136.06,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T19:00:36.594066"
+    }
+  ],
+  "timestamp": "2025-12-26T19:00:36.660598"
+}
+
+===== 任务完成状态发送记录 - 2025-12-26 19:00:38 =====
+{
+  "task_id": "T084",
+  "status": "completed",
+  "completion_time": "2025-12-26T19:00:37.912590",
+  "agv_id": "AMB-01",
+  "agv_name": "",
+  "task_type": "",
+  "target_location": ""
+}
+===== 任务完成状态发送记录结束 =====
+
+===== AGV详细运行状态发送记录 - 2025-12-26 19:00:38 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5501,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 136.06,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T19:00:38.581653"
+    }
+  ],
+  "timestamp": "2025-12-26T19:00:38.655555"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 19:00:40 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5595,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 136.182,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T19:00:40.495118"
+    }
+  ],
+  "timestamp": "2025-12-26T19:00:40.588076"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 19:00:42 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.6112,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 136.631,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T19:00:42.546159"
+    }
+  ],
+  "timestamp": "2025-12-26T19:00:42.613429"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 19:00:44 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.648,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 137.375,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T19:00:44.610922"
+    }
+  ],
+  "timestamp": "2025-12-26T19:00:44.657337"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 19:00:46 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5668,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 139.208,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T19:00:46.539112"
+    }
+  ],
+  "timestamp": "2025-12-26T19:00:46.587147"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 19:00:48 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.6357,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 140.728,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T19:00:48.474205"
+    }
+  ],
+  "timestamp": "2025-12-26T19:00:48.558594"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 19:00:50 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.6249,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 142.244,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T19:00:50.580933"
+    }
+  ],
+  "timestamp": "2025-12-26T19:00:50.649013"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 19:00:52 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.7076,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 143.443,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T19:00:52.534728"
+    }
+  ],
+  "timestamp": "2025-12-26T19:00:52.589309"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 19:00:54 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.7817,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 143.982,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T19:00:54.498417"
+    }
+  ],
+  "timestamp": "2025-12-26T19:00:54.603352"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 19:00:56 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "COMPLETED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.7605,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 144.07,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T19:00:56.540820"
+    }
+  ],
+  "timestamp": "2025-12-26T19:00:56.625526"
+}
+
+===== 任务完成状态发送记录 - 2025-12-26 19:00:57 =====
+{
+  "task_id": "T085",
+  "status": "completed",
+  "completion_time": "2025-12-26T19:00:56.994439",
+  "agv_id": "AMB-01",
+  "agv_name": "",
+  "task_type": "",
+  "target_location": ""
+}
+===== 任务完成状态发送记录结束 =====
+
+===== AGV详细运行状态发送记录 - 2025-12-26 19:00:58 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.7668,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 144.072,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T19:00:58.612723"
+    }
+  ],
+  "timestamp": "2025-12-26T19:00:58.687334"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 19:01:00 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.8141,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 144.082,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T19:01:00.586311"
+    }
+  ],
+  "timestamp": "2025-12-26T19:01:00.651346"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 19:01:02 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.7216,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 144.094,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T19:01:02.618919"
+    }
+  ],
+  "timestamp": "2025-12-26T19:01:02.683699"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 19:01:04 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.738,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 144.377,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T19:01:04.648118"
+    }
+  ],
+  "timestamp": "2025-12-26T19:01:04.732654"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 19:01:08 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.7609,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 145.372,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T19:01:07.910013"
+    }
+  ],
+  "timestamp": "2025-12-26T19:01:08.066503"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 19:01:09 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.7164,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 146.117,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T19:01:08.347410"
+    }
+  ],
+  "timestamp": "2025-12-26T19:01:09.464426"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 19:01:10 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.6815,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 146.265,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T19:01:10.622142"
+    }
+  ],
+  "timestamp": "2025-12-26T19:01:10.900509"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 19:01:12 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.6587,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 146.322,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T19:01:12.418254"
+    }
+  ],
+  "timestamp": "2025-12-26T19:01:12.503830"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 19:01:14 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5716,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 146.327,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T19:01:14.394334"
+    }
+  ],
+  "timestamp": "2025-12-26T19:01:14.570794"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 19:01:16 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5834,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 146.333,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T19:01:16.687064"
+    }
+  ],
+  "timestamp": "2025-12-26T19:01:16.775845"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 19:01:18 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.643,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 146.475,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T19:01:18.592170"
+    }
+  ],
+  "timestamp": "2025-12-26T19:01:18.648821"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 19:01:20 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.673,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 146.93,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T19:01:20.603914"
+    }
+  ],
+  "timestamp": "2025-12-26T19:01:20.716119"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 19:01:22 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.6004,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 148.263,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T19:01:22.599236"
+    }
+  ],
+  "timestamp": "2025-12-26T19:01:22.667420"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 19:01:24 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.724,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 149.475,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T19:01:24.811957"
+    }
+  ],
+  "timestamp": "2025-12-26T19:01:24.857425"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 19:01:26 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.7447,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 150.169,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T19:01:26.323034"
+    }
+  ],
+  "timestamp": "2025-12-26T19:01:26.399432"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 19:01:28 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "COMPLETED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.753,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 150.331,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T19:01:28.360745"
+    }
+  ],
+  "timestamp": "2025-12-26T19:01:28.485341"
+}
+
+===== 任务完成状态发送记录 - 2025-12-26 19:01:29 =====
+{
+  "task_id": "T086",
+  "status": "completed",
+  "completion_time": "2025-12-26T19:01:28.991656",
+  "agv_id": "AMB-01",
+  "agv_name": "",
+  "task_type": "",
+  "target_location": ""
+}
+===== 任务完成状态发送记录结束 =====
+
+===== AGV详细运行状态发送记录 - 2025-12-26 19:01:30 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.7725,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 150.337,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T19:01:30.381090"
+    }
+  ],
+  "timestamp": "2025-12-26T19:01:30.623016"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 19:01:32 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.7717,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 150.805,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T19:01:32.591769"
+    }
+  ],
+  "timestamp": "2025-12-26T19:01:32.655709"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 19:01:34 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.7249,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 151.564,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T19:01:34.580241"
+    }
+  ],
+  "timestamp": "2025-12-26T19:01:34.681330"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 19:01:36 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.7158,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 152.6,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T19:01:36.550499"
+    }
+  ],
+  "timestamp": "2025-12-26T19:01:36.608738"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 19:01:38 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.6185,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 153.729,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T19:01:38.482159"
+    }
+  ],
+  "timestamp": "2025-12-26T19:01:38.611495"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 19:01:40 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.648,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 154.246,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T19:01:40.413586"
+    }
+  ],
+  "timestamp": "2025-12-26T19:01:40.501946"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 19:01:42 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "RUNNING",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.6596,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 154.32,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T19:01:42.516808"
+    }
+  ],
+  "timestamp": "2025-12-26T19:01:42.661479"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 19:03:51 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "",
+      "is_emergency_stop": false,
+      "current_battery": "",
+      "confidence": 0,
+      "control_right_status": "",
+      "positioning_status": "",
+      "navigation_status": "",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 0,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T19:03:51.653121"
+    }
+  ],
+  "timestamp": "2025-12-26T19:03:51.684524"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 19:03:52 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "COMPLETED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.6011,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 157.42,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T19:03:52.320465"
+    }
+  ],
+  "timestamp": "2025-12-26T19:03:52.397568"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 19:03:52 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "COMPLETED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.6324,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 157.42,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T19:03:52.507865"
+    }
+  ],
+  "timestamp": "2025-12-26T19:03:52.559979"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 19:03:53 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "COMPLETED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.6482,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 157.42,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T19:03:52.760820"
+    }
+  ],
+  "timestamp": "2025-12-26T19:03:53.022820"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 19:03:53 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "COMPLETED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.6637,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 157.901,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T19:03:53.587427"
+    }
+  ],
+  "timestamp": "2025-12-26T19:03:53.717931"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 19:03:54 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "CANCELED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.5557,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 158.246,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T19:03:54.167664"
+    }
+  ],
+  "timestamp": "2025-12-26T19:03:54.317909"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 19:03:54 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "CANCELED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.6522,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 158.246,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T19:03:54.381594"
+    }
+  ],
+  "timestamp": "2025-12-26T19:03:54.462221"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 19:03:54 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "CANCELED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.6231,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 158.246,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T19:03:54.678509"
+    }
+  ],
+  "timestamp": "2025-12-26T19:03:54.839725"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 19:03:55 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "CANCELED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.6182,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 158.375,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T19:03:55.002491"
+    }
+  ],
+  "timestamp": "2025-12-26T19:03:55.056563"
+}
+
+===== AGV详细运行状态发送记录 - 2025-12-26 19:03:55 =====
+{
+  "agv_list": [
+    {
+      "agv_id": "AMB-01",
+      "device_ip": "192.168.100.1",
+      "device_status": "不可接单",
+      "current_task": null,
+      "task_status": "CANCELED",
+      "is_emergency_stop": false,
+      "current_battery": -0.0,
+      "confidence": 0.6129,
+      "control_right_status": "",
+      "positioning_status": "重定位成功",
+      "navigation_status": "路径导航到站点",
+      "map_status": "20251120190243732",
+      "current_load_weight": 0,
+      "total_running_time": 158.375,
+      "error_code": "",
+      "error_message": "",
+      "status_update_time": "2025-12-26T19:03:55.396911"
+    }
+  ],
+  "timestamp": "2025-12-26T19:03:55.634275"
+}

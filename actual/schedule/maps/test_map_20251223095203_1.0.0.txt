@@ -1,0 +1,9 @@
+# MAP INFO
+name: test_map_20251223095203
+version: 1.0.0
+
+# ADVANCED NODES
+id,name,type,x,y,direction,properties
+
+# ADVANCED CURVES
+id,name,type,start_x,start_y,end_x,end_y,properties
